@@ -29,6 +29,8 @@ projects=(
   "Ansight/Ansight.csproj"
   "Ansight.Tools.Maui/Ansight.Tools.Maui.csproj"
   "Ansight.Maui/Ansight.Maui.csproj"
+  "Ansight.Tools.Avalonia/Ansight.Tools.Avalonia.csproj"
+  "Ansight.Avalonia/Ansight.Avalonia.csproj"
 )
 
 pack_args=()

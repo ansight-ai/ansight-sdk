@@ -145,7 +145,9 @@ for package_id in \
   Ansight.Tools.VisualTree \
   Ansight \
   Ansight.Tools.Maui \
-  Ansight.Maui; do
+  Ansight.Maui \
+  Ansight.Tools.Avalonia \
+  Ansight.Avalonia; do
   check_nuget_package "${package_id}"
 done
 
